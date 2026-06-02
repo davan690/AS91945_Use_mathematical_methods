@@ -1,0 +1,230 @@
+===== Page 1 =====
+MathematicalMethods
+Ratio calculations where one part is given
+Examples:
+1Finding a part
+Two brothers were given surfboards. The ratio of the length of the younger brother's
+surfboard to the older brother's surfboard was 7:9. If the younger brother's board is 2.1 m
+long, how long is the older brother's board?
+2.1 m
+Step 1:
+Calculate the value of each part:
+2.1 + 7 =0.3
+Step 2:
+Multiply the value of each part (0.3) by the number
+of parts (9):
+0.3x9=2.7
+So the older brother's board was 2.7 m long.
+2 Finding a total
+Alia and Nikora pooled their money to buy an $8 bag of lollies.Alia had $5 and Nikora
+had $3. If they shared them fairly and Nikora got 42 lollies, how many lollies were in the
+bag?
+Step 1:
+Find the total number of parts by adding the numbers
+in each share (5 and 3):
+5+3=8
+Step 2:
+Calculate the value of each part by dividing the number
+given (42) by the number of parts it represents (3):
+42 +3=14
+Step 3:
+Multiply the value of each part (14) by the total number
+of parts (8):
+14x8=112
+So there were 112 lollies in the bag.
+Answer the following questions.
+The ratio of the length of a boat's anchor rope to the depth of water should be 3:1 so that
+a boat is held in place. A skipper wants to anchor where the water is 16 m deep. How much
+anchor rope should he let out?
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+13
+===== Page 2 =====
+walkemaths
+The ratio of the leg span of the female katipo spider to that of the male is 6:1. Mature females
+havealegspanof32mm.What isthelegspanofamalekatipospider?
+The ratio of the number of species of spiders to the number of species of mammals is 25:3.
+If there are 5400 species of mammals, how many species of spiders are there?
+The ratio of Australians that have at least one pet to those that don't own a pet is 7:3
+If18.2millionAustralianshavepets,howmanyAustraliansdon'thavepets?
+104 cm high, how wide is it?
+When making pastry, the ratios (by mass) of flour to butter to water are 3:2:1. Morgan has
+only172gbutterandhewantstomakeasmuchpastryashecan.Howmuchflourandwater
+should he use?
+Emily, Eru and Ernie were paid to paint the garage. Emily spent 8 hours on the job, Eru spent
+5 hours and Ernie spent just 2 hours painting. If Eru was paid $90, how much were they paid
+altogether for the job?
+The steepest street in the world is Baldwin Street in Dunedin. For its steepest section, the ratio
+of the height it rises to the horizontal distance it covers is 1:1.34.The street rises 47m.What
+horizontaldistancedoesitcover?
+14
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN: 9780170477468
+===== Page 3 =====
+MathematicalMethods
+Scale diagrams
+.The scale tells us the ratio of a length in the picture or map compared with the corresponding
+lengthof thereal objectorthedistance.
+ Notice that these two lengths must be in the same units.
+The numbers are separated by a colon.
+There are two types of scale factor.
+1 The first number is smaller (usually 1) : the second number is bigger.
+This means the diagram is smaller than the real object.
+Example: Scale of 1:4 means 1 cm on the picture = 4 cm on the object.
+Picture
+Real paperclip
+1 cm
+4cm
+2 The first number is bigger: the second number is smaller (usually 1).
+This means the diagram is bigger than the real object.
+Example: Scale of 4:1 means 4 cm on the picture = 1 cm on the object.
+Picture
+Real pumpkin seed
+1cm
+4cm
+Examples:
+1 The diagram shows
+triceratops dinosaur
+whose actual length
+4cm
+is 8.1 m.
+9 cm
+Calculate the scale.
+9 cm on diagram =8.1 m in real life
+8.1 m _ 810 cm = 90 cm in real lfe.
+1 cm ondiagram=
+9 cm
+9cm
+So the scale is 1:90.
+The units must be the same.
+Calculate the actual height of the dinosaur.
+9cm on diagram =8.1m in real life
+Triceratops height = 4 cm on diagram = 8.1 x
+= 3.6 m in real life.
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+15
+===== Page 4 =====
+walkenaths
+2 This illustration of a Chevrolet lmpala coupe is drawn to a scale of 1:50.
+This means that 1 cm on the illustration = 50 cm on the car.
+Measure the length of the car in the diagram and calculate the length of the real car.
+1 cm on diagram = 50 cm on the car
+Carlength=11.2cmonthediagram=50x11.2
+= 560 cm
+= 5.6m
+3 This diagram of a housefly is drawn to a scale of 5:1.
+This means that 5 cm on the diagram = 1 cm on the fly.
+Measure the length of thebody(including the head) on the
+diagram and calculate the length of the body of a housefly.
+5 cm on diagram = 1 cm on the fly
+Body length = 3 cm on diagram = 1 ×
+= 0.6 cm
+= 6 mm
+Answer the following questions.
+An image of an object is 40 mm wide.
+A distance on a map is 50 mm. The real
+The actual object is 800 mm wide.
+distance is 20km.Calculate the scale.
+Calculate the scale.
+An image of an object is 80 cm wide. The
+An image of an object is 6 cm wide. The
+actual object is 2 cm wide.Calculate the
+actual objectis3mmwide.Calculatethe
+scale.
+scale.
+16
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN:9780170477468
+===== Page 5 =====
+MathematicalMethods
+This motorbike was designed by New Zealander John
+Britten. The scale in this photograph is 1:40, and the
+length of the bike image is 5 cm.
+How long is the actual bike?
+Hamish has done a drawing of a biplane using a
+scale of 1:125. Measure the length of the biplane in
+the diagram and use it to calculate the length of the
+real biplane.
+The scale in this photograph is 1:5. Measure the length of this image and calculate the actual
+length of this papa hou (treasure box).
+The scale for this photograph of a mosquito is 5:1.
+Measure the total length of this mosquito, including
+its legs,and use itto calculatethe lengthof a real
+mosquito.
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+===== Page 6 =====
+walkernaths
+This is a photograph of a single peppercorn. The scale
+is 15:1. Measure its maximum diameter, and use this
+to calculate the diameter of the actual peppercorn.
+10
+The scale for this map is 1:200 000. Measure the
+length of Lake Rotoroa on the map and use your
+measurement to calculate the actual length of
+Lake Rotoroa.
+1030
+Lake
+Rotoroa
+400
+11
+The scalefor this map is 1:500 000.Measure the
+length of Rangitoto ki te Tonga/D'Urville Island
+on themap and useyour measurementto
+calculateitsactuallength
+Rangitotoki te Tonga /
+D'Urville Island
+18
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN: 9780170477468
+===== Page 7 =====
+MathematicalMethods
+This is a design for a tiny house.The scale is 1:50.
+Calculate the total length of the tiny home.
+Will a bed that is 165 cm wide by 203 cm long fit in the bedroom? Explain your answer.
+13
+The diagram shows the plan for a garden.
+Thetwolargetrees on the left havediameters of 3m.Calculate the scaleforthis plan.
+Use the scale to calculate the total length of the garden (not counting the overhang of
+the trees).
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+19
+===== Page 8 =====
+walkemaths
+Powers
+Fractional powers and roots
+What are roots?
+Finding the square root of a number is the same as asking what two identical numbers multiply
+to produce that number, e.g. /9 = ?x ?
+-/3x3
+= 3
+Finding the cube root of a number is the same as asking what three identical numbers multiply
+to produce that number, e.g. /27 = /? x?× ?
+=/3x3×3
+=3
+Roots can also bewrittenas fractional powers.
+Examples:
+These are different ways of writing the same thing.
+1 25 -3/25
+2643=364
+= V25
+- 4
+= 5
+You can find the value of a root or fractional power using your calculator.
+Cube roots:
+Any other roots:
+Square roots:
+Rewrite these numbers using root signs, and find their values.
+16 2
+492
+0.04 2
+1253
+0.0273
+17283
+32
+0.02564
+20
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN: 9780170477468

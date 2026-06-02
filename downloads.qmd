@@ -1,0 +1,28 @@
+---
+title: "Downloads"
+subtitle: "Printable PDFs for AS91945"
+---
+
+## Weekly Teaching Bundles
+
+Each bundle contains lesson plans, activities, and worked examples for that week's focus topic.
+
+| Week | Topic | Download |
+|------|-------|----------|
+| Week 1 | Diagnostic Reset | [PDF](weekly-bundles/week1-diagnostic-reset.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 2 | Ratio, Rate & Scaling | [PDF](weekly-bundles/week2-ratio-rate-scaling.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 3 | Formulae & Rearranging | [PDF](weekly-bundles/week3-formulae-rearranging.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 4 | Tables, Graphs & Patterns | [PDF](weekly-bundles/week4-tables-graphs-patterns.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 5 | Measurement & Unit Conversion | [PDF](weekly-bundles/week5-measurement-unit-conversion.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 6 | Geometry & Space | [PDF](weekly-bundles/week6-geometry-space.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 7 | Multi-Step Investigations | [PDF](weekly-bundles/week7-multi-step-investigations.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 8 | Merit & Excellence Communication | [PDF](weekly-bundles/week8-merit-excellence-communication.pdf){.btn .btn-outline-primary .btn-sm} |
+| Week 9 | Assessment Preparation | [PDF](weekly-bundles/week9-assessment-preparation.pdf){.btn .btn-outline-primary .btn-sm} |
+
+## How to Print
+
+1. Click the **PDF** button next to the bundle you want
+2. Open in your PDF viewer and select **File → Print**
+3. For double-sided printing, enable "Print on both sides" in your printer settings
+
+> **Tip for teachers:** Bundles are designed to print as A4 booklets (4 pages per sheet, double-sided).

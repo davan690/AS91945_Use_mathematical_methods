@@ -1,0 +1,93 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - resources/**
+  render:
+    - index.qmd
+    - students.qmd
+    - teachers.qmd
+    - downloads.qmd
+    - README.md
+    - textbook/*.md
+    - worksheets/*.md
+    - weekly-bundles/*.md
+    - handouts/*.md
+    - support/*.md
+    - reference/*.md
+
+bibliography: references.bib
+
+website:
+  title: "AS91945 Learning Studio"
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: students.qmd
+        text: Student Start
+      - href: support/student-learning-hub.md
+        text: Student Hub
+      - href: textbook/as91945-starter-textbook.md
+        text: Textbook
+      - href: teachers.qmd
+        text: Teacher Hub
+      - href: downloads.qmd
+        text: Downloads
+      - href: README.md
+        text: Unit Overview
+
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - section: Student Zone
+        contents:
+          - index.qmd
+          - students.qmd
+          - support/student-learning-hub.md
+          - support/differentiated-learning-pathways.md
+          - textbook/as91945-starter-textbook.md
+          - support/student-support-pack.md
+      - section: Practice Zone
+        contents:
+          - worksheets/as91945-worksheet-pack.md
+          - worksheets/as91945-worksheet-answers.md
+          - weekly-bundles/pre-holiday-8-period-practice-sets.md
+          - weekly-bundles/pre-holiday-mini-diagnostic-period7.md
+          - weekly-bundles/pre-holiday-revision-test-period8.md
+          - handouts/printable-student-planning-sheet.md
+          - handouts/printable-pythagoras-starter-sheet.md
+          - handouts/printable-pythagoras-extension-sheet.md
+          - handouts/printable-merit-excellence-writer-sheet.md
+          - handouts/printable-process-checklist.md
+      - section: Teacher Zone
+        contents:
+          - teachers.qmd
+          - README.md
+          - support/teacher-implementation-guide.md
+          - support/term1-unit-plan-covered-content.md
+          - weekly-bundles/week1-diagnostic-reset.md
+          - weekly-bundles/week2-ratio-rate-scaling.md
+          - weekly-bundles/week3-formulae-rearranging.md
+          - weekly-bundles/week4-tables-graphs-patterns.md
+          - weekly-bundles/week5-measurement-unit-conversion.md
+          - weekly-bundles/week6-geometry-space.md
+          - weekly-bundles/week7-multi-step-investigations.md
+          - weekly-bundles/week8-merit-excellence-communication.md
+          - weekly-bundles/week9-assessment-preparation.md
+      - section: Reference
+        contents:
+          - reference/as91945-assessment-brief.md
+          - reference/section2-baseline-ocr-integration.md
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: false
+    toc-depth: 2
+    smooth-scroll: true

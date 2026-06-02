@@ -1,0 +1,51 @@
+---
+title: "Teacher Hub"
+subtitle: "Planning, bundles, and assessment workflow"
+---
+
+::: {.hero-panel}
+::: {.hero-tag}
+Teacher planning pathway
+:::
+
+## Use this page to run the unit with minimal setup time
+
+Everything below is arranged in sequence so you can print, teach, and track progress quickly.
+:::
+
+## Rapid Setup (Before Week 1)
+
+1. [Assessment Brief](reference/as91945-assessment-brief.md)
+2. [Teacher Implementation Guide](support/teacher-implementation-guide.md)
+3. [Week 1 Diagnostic and Reset](weekly-bundles/week1-diagnostic-reset.md)
+
+## Weekly Bundle Workflow
+
+1. Select the weekly file from [Downloads](downloads.qmd) or open the source page.
+2. Print student pages and keep answers/rubrics for marking.
+3. Teach using the recommended sequence.
+4. Record patterns of misconceptions and feed them into next week's grouping.
+
+## Sequence Pages
+
+- [Week 1: Diagnostic and Reset](weekly-bundles/week1-diagnostic-reset.md)
+- [Week 2: Ratio, Rate, Scaling](weekly-bundles/week2-ratio-rate-scaling.md)
+- [Week 3: Formulae and Rearranging](weekly-bundles/week3-formulae-rearranging.md)
+- [Week 4: Tables, Graphs, Patterns](weekly-bundles/week4-tables-graphs-patterns.md)
+- [Week 5: Measurement and Unit Conversion](weekly-bundles/week5-measurement-unit-conversion.md)
+- [Week 6: Geometry and Space](weekly-bundles/week6-geometry-space.md)
+- [Week 7: Multi-Step Investigations](weekly-bundles/week7-multi-step-investigations.md)
+- [Week 8: Merit and Excellence Communication](weekly-bundles/week8-merit-excellence-communication.md)
+- [Week 9: Assessment Preparation](weekly-bundles/week9-assessment-preparation.md)
+
+## Classroom Support Resources
+
+- [Student Support Pack](support/student-support-pack.md)
+- [Term 1 Covered Content Plan](support/term1-unit-plan-covered-content.md)
+- [Student Learning Hub](support/student-learning-hub.md)
+- [Differentiated Learning Pathways](support/differentiated-learning-pathways.md)
+
+## Assessment and Moderation Notes
+
+- [Unit Overview and Evidence Rationale](README.md)
+- [OCR Integration Notes](reference/section2-baseline-ocr-integration.md)

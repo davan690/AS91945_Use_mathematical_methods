@@ -1,0 +1,229 @@
+===== Page 1 =====
+MathematicalMethods
+Rates and proportions
+A rate is a relationship between two quantities.
+Rates are often written using the word 'per'.
+'Per'means for each'and is another way of saying divide.
+Examples: the amount ($) paid per hour for gardening;
+the speed at which a person walks in kilometres per hour.
+When we use two rates in a calculation, we assume that the relationship between the
+quantities in each remains constant. We assume that they are in proportion.
+Example: 8 kg of kumara cost $23.92. Calculate the cost of 3 kg of kumara.
+Method 1:
+Find the value of one unit and multiply this by the number of units you need.
+8 kg cost $23.92, so 1 kg costs $23.92 + 8 = $2.99 
+One unit (1 kg)
+3 kg cost 3 x $2.99 = $8.97
+costs $2.99.
+Method 2:
+Use fractions.
+Because you are trying to find a
+8 kg cost $23.92.
+price, put the price on the right.
+copy
+3 kg cost $23.92 x
+$8.97
+Multiply by either
+Use
+or
+here because 3kg will cost less.
+Answer the following questions.
+If 4 kg of oranges cost $23.96, how much
+If 4 kg of mince cost $47.80, calculate the
+would 3 kg of oranges cost?
+cost of 7 kg of mince.
+Lastyear,Meremade13jarsofjamfrom
+If 210 million posts are created on a social
+3.25 kg of plums. How many jars can she
+media app every day, how many are posted
+expect to fill with4.5kg of plums?
+each hour?
+Hairgrowsat3.5mmevery10days.How
+OneNewZealanddollarbuys$US0.63.If
+much does hair grow in a year (365 days)?
+Angus brings $US567.00 into New Zealand,
+Write your answer to the nearest millimetre.
+how many New Zealand dollars will he get
+when he changes it?
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+===== Page 2 =====
+walkemaths
+Inverse proportions
+In the previous section, as one quantity got bigger, the other also got bigger, e.g. as the mass
+of kumara increased,the cost also increased.
+ln some relationships, as one quantity gets bigger, the other becomes smaller, e.g. the faster
+you travel to school, the shorter the time it takes you.
+Example:Matilda bikes home from town. She can travel at 21 kph and it takes her 13 minutes.
+How long would it take her to walk home from town at 5kph?
+Method 1: 
+Find the value of one unit and multiply this by the number of units you need.
+At 21 kph she takes 13 min, so at 1 kph it would take her 21 x 13 = 273 min
+At5kph shewill take273-5=54.6min
+Notice that you need to
+Method 2:
+multiply because at 1kph it
+Use fractions.
+will take her longer.
+At21kph shetakes 13min
+copy
+21
+At
+ 5 kph she takes 13 x
+54.6min
+21
+21
+Multiply by either
+Use
+here because it will take her longer to walk
+Answer the following questions.
+It took 11 minutes to fill the bath using just
+A snail moving at 1 m per hour took
+the cold tap. If both taps are used and they
+12minutes to climb a wall.Abeetletook
+have similar flow rates, how long will it take
+1.5minutestoclimbthesamewall.How
+to fill the bath?
+fast was the beetle moving?
+On Monday, Hemi jogged home from
+It took a team of six painters 10 days to
+schoolat6kphandittookhim40min.On
+paint an office block. How long should it
+Tuesday he walked at 5 kph. How long did
+take a team of 7 painters to do the same
+it take him?
+job?
+It took three and a half hours for 7 parents
+A spa pool takes 17± minutes to fill at
+to make480 lamingtons.If only5parents
+a rate of 120 L per minute. How many
+were doing the same job, how long in
+minutes would it take to fill at a rate of
+hours and minutes)would ittakethem?
+150 Lper minute?
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN: 9780170477468
+===== Page 3 =====
+MathematicalMethods
+Assumptionsand limitations
+When answering questions, we should discuss any assumptions we have made:we often
+assume certain conditions apply.
+Examples: From the previous page:
+2 We assumed that the snail and the beetle took the same route up the wall and we assumed
+that both climbed the wall in similar weather conditions.
+3 We assumed that conditions were similar and there wasn't, for instance, a strong wind on
+one of the days. We assumed that his backpack was about the same mass on each day.
+4 We assumed that all the painters worked at the same rate.
+5 We assumed that all the parents made lamingtons at the same rate.
+We also need to discuss any limitations to our answers:when or to whom would ouranswer
+not apply.
+Examples:Fromtheprevious page:
+2 Our answer would apply only to snails and beetles of the same size and species.
+3 Our answer would apply only to Hemi and this particular route, not to other routes which
+might require, for instance, waiting for light changes.
+4 Our answer would apply only to this paint job on this building. Other paint jobs may involve
+different painting skills, such as painting around windows, using several colours, etc.
+5 Our answer would apply only to making of lamingtons of the same size and shape.
+Often, assumptions and limitations can overlap, so don't worry too much about distinguishing
+between them.
+Answer the following questions.
+A recipe requires 3 cups of flour for 15 cookies. How many cookies could be made with
+7 cups of flour?
+3:15
+5×7=35cerkies
+1:5
+Discuss any assumptions and limitations of your answer.
+We assumc thrt all ofher
+ngred
+A flea can jump a distance of 200 times its body length. If Gia could jump the equivalent
+of a flea and she is 165 cm long, how far could she jump?
+Discuss any assumptions and limitations of your answer.
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+===== Page 4 =====
+walkemaths
+Hemi cantype125words in5minutes.Howlongwould ittakehimtotypea1000-word
+document?
+Discuss any assumptions and limitations of your answer.
+Dirk is going to England.One New Zealand dollarbuysf0.52 (pounds sterling).He
+needsf500.00forwhenhefirstarrives.Howmuchwill thiscosthim inNewZealand
+dollars?
+Discuss anyassumptions andlimitations of youranswer.
+There is an average of 126,000 spiders per hectare (10 000 m2) in green areas. How many
+spiders could you expect to have on a rugby field (7000 m2)?
+Discussanyassumptionsand limitationsofyouranswer.
+Albatross can circle the globe (40 000 km) in 46 days. How long would it take one to fly
+the length of New Zealand (2090 km)? Write your answer to the nearest hour.
+Discuss any assumptions and limitations of your answer.
+10
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN: 9780170477468
+===== Page 5 =====
+MathematicalMethods
+Ratios
+Ratios show how an amount is split into several shares, often different sizes.
+Both parts of a ratio must use the same units.
+Ratios generally use whole numbers, not decimals or fractions, and are written in their
+simplest form.
+A colon () is used to separate the two numbers, e.g. 2:3 means 'two parts to three parts'.
+Using ratios where the total is given
+Example: $279 needs to be shared between two people in the ratio 4:5.
+When there is a quantity that needs to be split using a ratio, follow these steps.
+Step 1:
+Find the total number of parts by adding the
+numbers in each share:
+4+ 5= 9
+Step 2:
+Find the value of one part by dividing the total
+by the number of parts:
+$279 → 9 = $31
+Step 3:
+Multiply the value of one part by each part of the ratio:
+4 x $31 :5 x$31
+So the ratio of money is
+$124:$155
+So one person gets $124 and the other gets $155.
+$279 split into 9
+$31
+$31
+$31
+$31
+$31
+$31
+$31
+$31
+$31
+Another wayto think of this is
+of $279.
+4 parts = $124
+5 parts = $155
+Note: While the ratio doesn't have units or decimals, your answer could have these.
+Share the quantities in the given ratios.
+16 kg in the ratio 5:3
+$90 in the ratio 11:4
+$108 needs to be split between Ali and Fred in the ratio of 4:5. How much should each person
+receive?
+ISBN: 9780170477468
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+===== Page 6 =====
+walkermaths
+In New Zealand, the ratio of left-handed to right-handed people is 1:9. In a school with a roll of
+1437students,howmanywouldyouexpecttobelefthanded?
+In a beehive,the ratio offemale workerbees tomaledrone bees is 110:1.If ahive contains
+59 940 bees (not counting the queen), how many of these will be female worker bees?
+InNewZealand,theratio ofpetownerstothosethatdon't own apetis16:9.In2023,the
+population was 5.2 million. How many pet owners were there?
+Jeremy, Julia and Jai got paid $260 for some gardening. Jeremy worked for 3 hours, Julia for
+4 hours and Jai for 1 hour. How much money should each of them receive?
+Amanda is helping to make up food parcels for four families. The families consist of one with
+six people, two with four people, and one with two people. She has 12.8 kg of potatoes to
+share between them. What mass of potatoes should each family get?
+Mila paid $3.00 towards a packet of 33 pineapple lumps, and Matiu paid the remaining $3.60.
+If the pineapple lumps are shared fairly between them, how many should each get?
+10
+Four families combined to buy a 10 kg bag of rice. One family paid $13.50, the second paid
+$18.00, a third paid $9.00, and the fourth paid $4.50. If the rice is divided fairly, how much rice
+should each family get?
+12
+PHOTOCOPYING OF THIS PAGE IS RESTRICTED UNDER LAW.
+ISBN: 9780170477468

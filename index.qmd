@@ -1,0 +1,98 @@
+---
+title: "AS91945 Use Mathematical Methods"
+format:
+  html:
+    sidebar: false
+    toc: false
+    body-classes: landing-page
+---
+
+::: {.hero-panel}
+::: {.hero-tag}
+Level 1 Maths | AS91945 | Aotearoa NZ Contexts
+:::
+
+# Learn maths that connects to real life
+
+This site is designed as a student-first learning studio. Start with one clear pathway, build confidence through guided practice, and move toward independent investigation work.
+
+[Start Student Pathway](students.qmd){.btn-portal}
+[Open Textbook](textbook/as91945-starter-textbook.md){.btn-portal .btn-portal-alt}
+:::
+
+## Choose Your Route
+
+::: {.card-grid}
+::: {.portal-card}
+### Student Start
+Use this for class learning, catch-up, and revision.
+
+[Go to Student Start](students.qmd)
+:::
+
+::: {.portal-card}
+### Practice Sets
+Short practice, weekly sets, and diagnostic checks.
+
+[Open Practice Resources](weekly-bundles/pre-holiday-8-period-practice-sets.md)
+:::
+
+::: {.portal-card}
+### Core Textbook
+Read examples, methods, and worked steps by topic.
+
+[Open Starter Textbook](textbook/as91945-starter-textbook.md)
+:::
+
+::: {.portal-card}
+### Teacher Hub
+Planning guides, weekly bundles, and assessment prep.
+
+[Open Teacher Hub](teachers.qmd)
+:::
+:::
+
+## This Week's Flow
+
+1. Complete one set from [Current Practice Sets](weekly-bundles/pre-holiday-8-period-practice-sets.md).
+2. If stuck, use [Student Support Pack](support/student-support-pack.md) and [Differentiated Pathways](support/differentiated-learning-pathways.md).
+3. Check readiness with [Mini Diagnostic](weekly-bundles/pre-holiday-mini-diagnostic-period7.md).
+4. Consolidate with [Revision Test](weekly-bundles/pre-holiday-revision-test-period8.md).
+
+## Student Toolkit
+
+::: {.card-grid}
+::: {.portal-card .small-card}
+### Plan your thinking
+[Planning Sheet](handouts/printable-student-planning-sheet.md)
+:::
+
+::: {.portal-card .small-card}
+### Improve written explanations
+[Merit/Excellence Writer Sheet](handouts/printable-merit-excellence-writer-sheet.md)
+:::
+
+::: {.portal-card .small-card}
+### Track process evidence
+[Process Checklist](handouts/printable-process-checklist.md)
+:::
+
+::: {.portal-card .small-card}
+### Move to extension
+[L2 Trig 2.4 Reference](support/trig-2-4-further-learning-reference.md)
+:::
+:::
+
+## Teacher Snapshot
+
+If you are planning from scratch, start with:
+
+1. [Teacher Hub](teachers.qmd)
+2. [Teacher Implementation Guide](support/teacher-implementation-guide.md)
+3. [Week 1 Diagnostic Bundle](weekly-bundles/week1-diagnostic-reset.md)
+
+## Full Unit and Reference
+
+- [Unit Overview](README.md)
+- [Assessment Brief](reference/as91945-assessment-brief.md)
+- [OCR Integration Notes](reference/section2-baseline-ocr-integration.md)
